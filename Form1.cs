@@ -46,6 +46,11 @@ namespace _14.Hafta_YeniYil
 
         private void button1_Click(object sender, EventArgs e)
         {
+            if(txtAd.Text == "")
+            {
+                MessageBox.Show("Lütfen adınızı giriniz.", "Uyarı", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
             sansMesaji();
            
         }
